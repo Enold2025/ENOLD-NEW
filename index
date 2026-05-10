@@ -1,0 +1,63 @@
+<!Doctype html>
+<html lang="fr">
+		<head>
+			<meta charset="UTF-8">
+			<meta name="viewort" content="width=device-widthinitial scale=1.0">
+			<title>premye travay nou nan pc </title>
+		
+		
+		
+		
+		</head>
+		<body>
+		<h1> ENOLD PIERRE<h1>
+		<h2> ENOLD PIERRE<h2>
+		<h3> ENOLD PIERRE<h3>
+							<hr>
+							<p><strong>Enold</strong> <b>PIERRE</b> se yon etidyan nan <i><u>power academie
+							</u></i> <mark>en html e CSS</I></mark>
+							
+	                        <br><br>
+							<hr> 
+							<p><strong>Enold</strong> <b>PIERRE</b> se yon etidyan nan <i><u>power academie
+							</u></i> <mark>en html e CSS</I></mark>	
+							<hr>	
+							<h2>
+								Liste dezodone
+							</h2>
+							<p> nan paragraf sa a,nap kreye yon lis dezodone
+							<ul>
+							<li>ENOLD</li>
+							<li>YOUDE</li>
+							<li>WEEKENLOVE</li>
+							<li>NOLLYOUDE</li>
+							
+							</ul>
+							<h2>Liste Odone dekwasant</h2>
+							
+							<p> nan paragraf sa a,nap kreye yon lis odone dekwasant de tip ou od alfabetik.
+							<ol type="A" reversed>
+							<li>PIERRE</li>
+							<li>LOUIS</li>
+							<li>ELISMA</li>
+							<li>MS</li>
+							</ol>
+							
+							<hr>
+							
+							<h2>Media</h2>
+							<p> nan paragraf sa a,nou pral ajoute kek medya (imaj, odyo, video).
+							
+							<img src="FOTO..JPG">
+		
+		
+		
+		
+		</body>
+		<footer>
+		
+			
+		
+		
+		</footer>
+</html>
